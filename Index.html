@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ELECTRIC</title>
+    <link rel="icon" type="image/png" href="1-icons/icon-true-cadlic.png" />
+    <style>
+        /* Reset بسيط */
+        * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+        }
+
+        body {
+        background: #000;
+        color: #fff;
+        overflow-x: hidden;
+        }
+
+        /* اللوجو */
+        header .menu_logo {
+        position: absolute;
+        top: 15px;
+        left: 20px;
+        width: 120px;
+        z-index: 10;
+        }
+
+        /* القسم الرئيسي */
+        .hero_electric {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+        }
+
+        /* الفيديو فالباك */
+        .hero_electric video {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        filter: brightness(70%);
+        }
+
+        /* النصوص */
+        .ELECTRIC_content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        text-align: center;
+        color: #fff;
+        z-index: 5;
+        }
+
+        .ELECTRIC_content h1 {
+        font-size: 4rem;
+        font-weight: 700;
+        letter-spacing: 6px;
+        color: #fff;
+        /* background: rgba(0, 40, 255, 0.8); الباك ديال النص الأزرق */
+        padding: 10px 30px;
+        border-radius: 6px;
+        }
+
+        .ELECTRIC_content a {
+        display: inline-block;
+        margin-top: 20px;
+        padding: 12px 24px;
+        font-size: 1rem;
+        font-weight: bold;
+        text-decoration: none;
+        color: #fff;
+        background: transparent;
+        border: 2px solid #fff;
+        transition: all 0.3s ease;
+        }
+
+        .ELECTRIC_content a:hover {
+        background: #fff;
+        color: #000;
+        }
+            .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        background: #1236b4;
+        border-radius: 16px;
+        overflow: hidden;
+        width: 85%;
+        max-width: 1100px;
+        }
+
+        /* Left section (text) */
+        .left {
+        padding: 50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        }
+
+        .left h1 {
+        font-size: 2.2rem;
+        line-height: 1.4;
+        margin-bottom: 20px;
+        }
+
+        .left p {
+        margin: 15px 0;
+        color: #cfd7f2;
+        }
+
+        .btns {
+        margin-top: 25px;
+        display: flex;
+        gap: 20px;
+        }
+
+        .btns a {
+        padding: 12px 24px;
+        border-radius: 10px;
+        font-weight: bold;
+        text-decoration: none;
+        transition: 0.3s;
+        }
+
+        .btns a:first-child {
+        background: #4df0c4;
+        color: #000;
+        }
+
+        .btns a:first-child:hover {
+        background: #36cfa2;
+        }
+
+        .btns a:last-child {
+        color: #fff;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        }
+
+        .btns a:last-child:hover {
+        text-decoration: underline;
+        }
+
+        /* Right section (design bubble) */
+        .right {
+        background: #fff;
+        color: #000;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        flex-direction: column;
+        }
+
+        .bubble {
+        width: 260px;
+        height: 260px;
+        background: radial-gradient(circle at top left, #a6f0ff, #ffffff, #e6e6ff);
+        border-radius: 50%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 0 30px rgba(0,0,0,0.1);
+        }
+
+        .bubble h2 {
+        font-size: 2rem;
+        color: #0074ff;
+        }
+
+        .bubble p {
+        font-weight: bold;
+        }
+
+        .small-bubble {
+        width: 100px;
+        height: 100px;
+        background: radial-gradient(circle at top left, #7aefff, #fff);
+        border-radius: 50%;
+        position: absolute;
+        bottom: 40px;
+        left: 40px;
+        }
+        
+    </style>
+</head>
+<body>
+    
+    <header>
+        <img class="menu_logo" src="1-icons/Cadillac-Logo.png" alt="Cadillac-Logo">
+        <div class="hero_electric">
+            <video autoplay muted loop >
+                <source src="3-vid/1-slider/EV.mp4" type="video/mp4">
+            </video>
+            <div class="ELECTRIC_content" >
+                <h1>CELESTIQ</h1>
+                <a href="#">EXPLORE LINEUP →</a>
+            </div>
+        </div>
+        <br>
+        <div class="container">
+            <!-- النص -->
+            <div class="left">
+            <h1>For over 20 years we have been taking care of your cars</h1>
+            <p>Cadillac is known for offering vehicles that combine luxury, powerful performance, and elegant design with cutting-edge safety and entertainment technologies.</p>
+            <div class="btns">
+                <a href="#">About us</a>
+                <a href="#">↓ Check feedback</a>
+            </div>
+            </div>
+
+            <!-- الديزاين -->
+            <div class="right">
+            <div class="bubble">
+                <h2>100%</h2>
+                <p>Car Protection</p>
+            </div>
+            <div class="small-bubble"></div>
+            </div>
+        </div>
+        <!-- <div class="carwash">
+            <h2>
+                For over 20 years we have been taking care of you
+            </h2>
+            <p>Cadillac is known for offering vehicles that combine luxury, powerful performance, and elegant design with cutting-edge safety and entertainment technologies. From luxury sedans to sport utility vehicles (SUVs), Cadillac focuses on a complete driving experience</p>
+            <a href="#"> About us </a>
+            <div class="style_img">
+                <img src="4-img/2-CD,IMG/33.webp" alt="Cadillac is known for offering">
+            </div>
+            
+        </div> -->
+    
+    </header>
+
+
+    
+    
+    
+
+</body>
+</html>
